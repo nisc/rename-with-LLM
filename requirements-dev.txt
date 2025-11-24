@@ -82,7 +82,7 @@ pygments==2.19.2
     # via
     #   pytest
     #   rich
-pypdf==6.0.0
+pypdf==6.4.0
     # via rename-with-llm (pyproject.toml)
 pytesseract==0.3.13
     # via rename-with-llm (pyproject.toml)
