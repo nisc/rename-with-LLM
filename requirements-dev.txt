@@ -124,5 +124,5 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.1
     # via pydantic
-virtualenv==20.34.0
+virtualenv==20.36.1
     # via pre-commit
