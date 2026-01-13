@@ -24,7 +24,7 @@ distlib==0.4.0
     # via virtualenv
 distro==1.9.0
     # via openai
-filelock==3.19.1
+filelock==3.20.3
     # via virtualenv
 h11==0.16.0
     # via httpcore
